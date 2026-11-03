@@ -54,10 +54,10 @@
     {
       "name": "AurumWiseX — Financial Data Platform for Neo-Realty Investment",
       "url": "https://aurumwisex.com",
-      "techStack": "Python, FastAPI, MongoDB, Kafka, AWS, ReactJS, Docker, Jenkins",
+      "techStack": "Python, FastAPI, MySQL, MongoDB, Kafka, AWS, ReactJS, Docker, Jenkins",
       "achievements": [
         "Established backend infrastructure and RESTful APIs from inception for a neo-realty investment platform, laying the architectural foundation for scalable, high-concurrency workloads.",
-        "Modeled high performance financial data structures in MongoDB, supporting flexible schema evolution for investment and transaction records.",
+        "Designed and optimized high-performance financial data models in MySQL and stored semi-structured property data in MongoDB, enabling efficient query performance, scalability, and flexible schema evolution for investment and transaction records.",
         "Integrated Apache Kafka for event-driven, asynchronous data streaming, enabling real-time propagation of financial state changes across services."
       ]
     },
