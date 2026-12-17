@@ -3,12 +3,9 @@
     "primary": [
       "Python",
       "FastAPI",
+      "Django",
       "JavaScript",
       "TypeScript",
-      "Node.js",
-      "NestJS",
-      "Express.js",
-      "Fastify",
       "MongoDB",
       "Mongoose",
       "MySQL",
@@ -29,14 +26,12 @@
       "CI/CD",
       "Jenkins",
       "Unit Testing",
-      "Mocha",
-      "Chai",
-      "Jest",
+      "pytest",
       "Git",
       "Agile/Scrum",
       "JSON"
     ],
-    "secondary": ["Asana", "JIRA", "Jest", "AWS (Amazon Web Services)"]
+    "secondary": ["Asana", "JIRA", "Jest", "GitHub Copilot", "Cursor", "gemini AI"]
   },
   "projects": [
     {
@@ -73,7 +68,7 @@
     {
       "name": "Swoopos — Mobile POS Transaction System",
       "url": "https://swoopos.com",
-      "techStack": "Node.js, Express, AWS Route53",
+      "techStack": "Python, Express, AWS Route53",
       "achievements": [
         "Engineered low latency REST APIs for a mobile Point of Sale (POS) system, prioritizing transaction integrity and fault tolerant data synchronization across 1k+ devices.",
         "Modeled dynamic NoSQL schemas in MongoDB to manage complex inventory and transaction ledgers, supporting real-time reconciliation."
@@ -101,18 +96,18 @@
     {
       "name": "Manish Malhotra — Greenfield Couture E-Commerce Architecture",
       "url": "https://manishmalhotra.in",
-      "techStack": "Node.js, JavaScript, ReactJS, Next.js, AWS Route53",
+      "techStack": "Python, JavaScript, ReactJS, Next.js, AWS Route53",
       "achievements": [
-        "Spearheaded end to end API and database architecture for a high impact couture e-commerce project, built on Node.js, ReactJS, Next and Laravel/Lumen.",
+        "Spearheaded end to end API and database architecture for a high impact couture e-commerce project, built on Python, ReactJS, Next and Laravel/Lumen.",
         "Configured AWS Route53 DNS routing and integrated a Next.js frontend to support a performant luxury retail storefront."
       ]
     },
     {
       "name": "Ritu Kumar — Fashion E-Commerce Schema Design",
       "url": "https://www.ritukumar.com",
-      "techStack": "Node.js, JavaScript, Next.js, AWS Route53",
+      "techStack": "Python, JavaScript, Next.js, AWS Route53",
       "achievements": [
-        "Designed API and database schema from the ground up, establishing the core architecture for a fashion e-commerce platform on Node.js.",
+        "Designed API and database schema from the ground up, establishing the core architecture for a fashion e-commerce platform on Python.",
         "Managed AWS Route53 DNS configuration alongside Next.js frontend integration to support scalable, multi-region access."
       ]
     }
@@ -171,7 +166,7 @@
   ],
   "certificates": [
     { "name": "Certificate of Completion", "description": "JavaScript, Udemy" },
-    { "name": "Certificate of Completion", "description": "Node.js, Udemy" }
+    { "name": "Certificate of Completion", "description": "Python, Udemy" }
   ],
   "languages": [
     { "name": "English", "fluency": "Full Professional Proficiency" }
