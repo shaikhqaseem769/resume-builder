@@ -3,6 +3,8 @@
     "primary": [
       "Python",
       "FastAPI",
+      "Django",
+      "Pytest",
       "JavaScript",
       "TypeScript",
       "Node.js",
@@ -25,24 +27,25 @@
       "Swagger",
       "Postman",
       "Docker",
-      "AWS (EC2, S3, SES, RDS, SNS, SQS, Route53)",
+      "Kubernates",
+      "AWS (EC2, S3, SES, RDS, ECR, ECS, EKS, SQS, Route53)",
+      "Kubernates",
       "CI/CD",
       "Jenkins",
       "Unit Testing",
-      "Mocha",
-      "Chai",
-      "Jest",
+      "GenAI",
+      "OpenAI",
       "Git",
       "Agile/Scrum",
       "JSON"
     ],
-    "secondary": ["Asana", "JIRA", "Jest", "AWS (Amazon Web Services)"]
+    "secondary": ["Asana", "JIRA", "GitHub Copilot", "Cursor", "Amazon Q"]
   },
   "projects": [
     {
       "name": "OurShopee — Order Management & Event-Driven Integration Platform",
       "url": "https://ourshopee.com",
-      "techStack": "Python, FastAPI, Elasticsearch, MySQL, AWS (SQS, S3), ReactJS, Docker, CI/CD",
+      "techStack": "Python, FastAPI, Elasticsearch, MySQL, AWS Services, ReactJS, Docker, CI/CD",
       "achievements": [
         "Engineered a centralized Order Management System (OMS) and CRM in Python and ReactJS, automating invoice generation, shipping label processing, and return/replacement eligibility logic for a high-concurrency GCC marketplace serving 20k daily users.",
         "Architected a RAG based document analysis system using Python, LangChain, and Qdrant, ingesting 400+ page privacy policy documents and implementing chunking, embeddings, vector search, and contextual retrieval for AI-powered semantic analysis and question answering",
@@ -64,7 +67,7 @@
     {
       "name": "Hamleys India — Retail Platform Cloud Infrastructure",
       "url": "https://hamleys.in",
-      "techStack": "Python, FastAPI, Vue.js, Docker, AWS",
+      "techStack": "Python, FastAPI, React, Docker, AWS",
       "achievements": [
         "Translated business requirements into backend architecture for high traffic web and mobile e-commerce platforms, developing core APIs to support multi-channel retail operations.",
         "Containerized application environments using Docker and orchestrated AWS deployments, sustaining 99.9% uptime during peak retail traffic periods."
